@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="XploDroid v1.1.6 Banner">
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="85%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cardStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.3" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="340" rx="24" fill="url(#heroGrad)" />
+  <rect width="1200" height="340" rx="24" fill="url(#glowTeal)" />
+  <rect x="1.5" y="1.5" width="1197" height="337" rx="22.5" fill="none" stroke="url(#cardStroke)" stroke-width="1.5" />
+
+  <!-- Subtle Grid Accent -->
+  <g opacity="0.08" stroke="#2DD4BF" stroke-width="1">
+    <line x1="760" y1="0" x2="760" y2="340" />
+    <line x1="880" y1="0" x2="880" y2="340" />
+    <line x1="1000" y1="0" x2="1000" y2="340" />
+    <line x1="1120" y1="0" x2="1120" y2="340" />
+    <line x1="720" y1="85" x2="1200" y2="85" />
+    <line x1="720" y1="170" x2="1200" y2="170" />
+    <line x1="720" y1="255" x2="1200" y2="255" />
+  </g>
+
+  <!-- Official Adaptive App Icon -->
+  <g transform="translate(64, 78)">
+    <rect width="168" height="168" rx="38" fill="#0B132B" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="2" />
+    <g transform="translate(12, 12) scale(1.3333)">
+      <path fill="#2DD4BF" d="M24,34 L46,34 L52,41 L84,41 L84,74 C84,77.3 81.3,80 78,80 L30,80 C26.7,80 24,77.3 24,74 Z" />
+      <path fill="#0B132B" d="M43,51 L51,51 L54,56 L57,51 L65,51 L58,60.5 L65.5,70 L57.5,70 L54,65 L50.5,70 L42.5,70 L50,60.5 Z" />
+    </g>
+  </g>
+
+  <!-- Brand Title & Subtitle -->
+  <text x="272" y="128" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-0.5">XploDroid</text>
+  <rect x="574" y="92" width="112" height="32" rx="16" fill="#14B8A6" fill-opacity="0.18" stroke="#2DD4BF" stroke-width="1.2" />
+  <text x="630" y="113" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">v1.1.6</text>
+
+  <text x="272" y="168" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="500">Fast Native Android File Manager · 16 KB C11 Core · Material 3</text>
+  <text x="272" y="198" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">com.havizon.xplodroid  ·  DEV: DK47  ·  https://havizon.com  ·  All Rights Reserved</text>
+
+  <!-- Feature Badges -->
+  <g transform="translate(272, 224)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
+    <rect x="0" y="0" width="144" height="34" rx="10" fill="#101624" stroke="#1E293B" stroke-width="1.2" />
+    <text x="72" y="22" text-anchor="middle" fill="#E2E8F0">Android 8.0–16</text>
+
+    <rect x="156" y="0" width="144" height="34" rx="10" fill="#101624" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="1.2" />
+    <text x="228" y="22" text-anchor="middle" fill="#5EEAD4">16 KB C11 Core</text>
+
+    <rect x="312" y="0" width="154" height="34" rx="10" fill="#101624" stroke="#1E293B" stroke-width="1.2" />
+    <text x="389" y="22" text-anchor="middle" fill="#E2E8F0">XXH64 · BLAKE3</text>
+
+    <rect x="478" y="0" width="174" height="34" rx="10" fill="#101624" stroke="#1E293B" stroke-width="1.2" />
+    <text x="565" y="22" text-anchor="middle" fill="#E2E8F0">LocalSend v2 P2P</text>
+
+    <rect x="664" y="0" width="154" height="34" rx="10" fill="#101624" stroke="#0EA5E9" stroke-opacity="0.5" stroke-width="1.2" />
+    <text x="741" y="22" text-anchor="middle" fill="#BAE6FD">Google Play</text>
+  </g>
+</svg>
