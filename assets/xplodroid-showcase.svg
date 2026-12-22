@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="XploDroid v1.1.6 Capabilities Overview">
+  <defs>
+    <linearGradient id="bgPanel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B12" />
+      <stop offset="100%" stop-color="#0E1726" />
+    </linearGradient>
+    <linearGradient id="accentTeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F766E" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="600" rx="22" fill="url(#bgPanel)" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- PANEL 1: File Explorer & WAL -->
+  <g transform="translate(42, 34)">
+    <rect width="348" height="532" rx="30" fill="#090D16" stroke="#334155" stroke-width="2" />
+    <rect x="14" y="18" width="320" height="44" rx="12" fill="#101624" />
+    <circle cx="34" cy="40" r="8" fill="#2DD4BF" />
+    <text x="52" y="45" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">File Explorer</text>
+    <rect x="242" y="29" width="80" height="22" rx="11" fill="#0F766E" />
+    <text x="282" y="44" text-anchor="middle" fill="#ECFDF5" font-family="ui-monospace, monospace" font-size="11" font-weight="700">v1.1.6</text>
+
+    <!-- File List Card -->
+    <rect x="14" y="72" width="320" height="252" rx="14" fill="#101624" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="28" y="96" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="11" font-weight="700">/storage/emulated/0/Documents</text>
+
+    <rect x="24" y="108" width="300" height="38" rx="9" fill="#182235" />
+    <rect x="34" y="118" width="18" height="18" rx="4" fill="#3B82F6" />
+    <text x="62" y="132" fill="#F1F5F9" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Quarterly_Report.pdf</text>
+    <text x="312" y="132" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">2.4 MB</text>
+
+    <rect x="24" y="152" width="300" height="38" rx="9" fill="#132A2E" stroke="#14B8A6" stroke-width="1" />
+    <rect x="34" y="162" width="18" height="18" rx="4" fill="#F59E0B" />
+    <text x="62" y="176" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Project_Archive.zip</text>
+    <text x="312" y="176" text-anchor="end" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="11">Checked</text>
+
+    <rect x="24" y="196" width="300" height="38" rx="9" fill="#182235" />
+    <rect x="34" y="206" width="18" height="18" rx="4" fill="#14B8A6" />
+    <text x="62" y="220" fill="#F1F5F9" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Release_Notes.md</text>
+    <text x="312" y="220" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">18 KB</text>
+
+    <rect x="24" y="242" width="300" height="34" rx="10" fill="url(#accentTeal)" />
+    <text x="174" y="263" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Multi-Select · Inline Paste Across Folders</text>
+    <text x="28" y="305" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Local Storage · SAF SD / USB OTG · Bookmarks</text>
+
+    <!-- WAL + Recycle Bin -->
+    <rect x="14" y="336" width="320" height="134" rx="14" fill="#101624" stroke="#1E293B" stroke-width="1.2" />
+    <text x="28" y="360" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Crash-Safe Transfers &amp; Trash</text>
+    <rect x="24" y="374" width="300" height="40" rx="9" fill="#0F1D2C" stroke="#0EA5E9" stroke-opacity="0.4" stroke-width="1" />
+    <text x="34" y="391" fill="#BAE6FD" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Resumable WAL Journal (.xpart)</text>
+    <rect x="34" y="400" width="220" height="5" rx="2.5" fill="#1E293B" />
+    <rect x="34" y="400" width="184" height="5" rx="2.5" fill="#14B8A6" />
+    <text x="312" y="403" text-anchor="end" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="11">84%</text>
+    <text x="28" y="438" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">· Instant L1/L2 Thumbnails &amp; Directory Cache</text>
+    <text x="28" y="457" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">· Built-in Recycle Bin Restore &amp; Shred</text>
+
+    <text x="174" y="502" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="14" font-weight="700">1. Everyday Storage Explorer</text>
+    <text x="174" y="520" text-anchor="middle" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Local · SAF · Trash · Resumable Transfers</text>
+  </g>
+
+  <!-- PANEL 2: Security & 16 KB C11 Native Core -->
+  <g transform="translate(426, 34)">
+    <rect width="348" height="532" rx="30" fill="#090D16" stroke="#334155" stroke-width="2" />
+    <rect x="14" y="18" width="320" height="44" rx="12" fill="#101624" />
+    <circle cx="34" cy="40" r="8" fill="#0EA5E9" />
+    <text x="52" y="45" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Security &amp; Native Core</text>
+    <rect x="242" y="29" width="80" height="22" rx="11" fill="#182235" stroke="#2DD4BF" stroke-width="1" />
+    <text x="282" y="44" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="11" font-weight="700">16 KB</text>
+
+    <!-- C11 Integrity -->
+    <rect x="14" y="72" width="320" height="126" rx="14" fill="#101624" stroke="#1E293B" stroke-width="1.2" />
+    <text x="28" y="96" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">16 KB C11 Hash &amp; Verification</text>
+    <rect x="28" y="110" width="90" height="26" rx="7" fill="#182235" />
+    <text x="73" y="127" text-anchor="middle" fill="#2DD4BF" font-family="ui-monospace, monospace" font-size="11" font-weight="700">XXH64</text>
+    <rect x="128" y="110" width="92" height="26" rx="7" fill="#182235" />
+    <text x="174" y="127" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11" font-weight="700">BLAKE3</text>
+    <rect x="230" y="110" width="90" height="26" rx="7" fill="#182235" />
+    <text x="275" y="127" text-anchor="middle" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="11" font-weight="700">SHA-256</text>
+    <text x="28" y="160" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">· MD5 &amp; CRC32 file integrity inspection</text>
+    <text x="28" y="180" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11.5">· Magic-byte file extension spoof detection</text>
+
+    <!-- Isolation & Defense -->
+    <rect x="14" y="210" width="320" height="126" rx="14" fill="#101624" stroke="#1E293B" stroke-width="1.2" />
+    <text x="28" y="234" fill="#5EEAD4" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Sandboxed Execution &amp; Privacy</text>
+    <text x="28" y="258" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">· isolatedProcess AIDL parser sandbox</text>
+    <text x="28" y="278" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">· Zip-Slip canonical path traversal guard</text>
+    <text x="28" y="298" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">· One-tap Nuclear Wipe &amp; allowBackup=false</text>
+    <text x="28" y="318" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">R8 fullMode Hardened · Play Protect Verified</text>
+
+    <!-- Library Filters & Themes -->
+    <rect x="14" y="348" width="320" height="122" rx="14" fill="#101624" stroke="#1E293B" stroke-width="1.2" />
+    <text x="28" y="372" fill="#38BDF8" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Adaptive Design &amp; Library</text>
+    <text x="28" y="396" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">· Quick filters: Media, Docs, Archives, APK</text>
+    <text x="28" y="416" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">· Material 3 Light, Dark &amp; AMOLED Black</text>
+    <text x="28" y="436" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">· Full English &amp; Tiếng Việt Localization</text>
+    <text x="28" y="456" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">App Manager · Sort · Search · Recent History</text>
+
+    <text x="174" y="502" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="14" font-weight="700">2. Integrity &amp; Hardened Core</text>
+    <text x="174" y="520" text-anchor="middle" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">16 KB Aligned C11 · Zero Ads · Zero Bloat</text>
+  </g>
+
+  <!-- PANEL 3: Archives, Viewers & LocalSend v2 -->
+  <g transform="translate(810, 34)">
+    <rect width="348" height="532" rx="30" fill="#090D16" stroke="#334155" stroke-width="2" />
+    <rect x="14" y="18" width="320" height="44" rx="12" fill="#101624" />
+    <circle cx="34" cy="40" r="8" fill="#A78BFA" />
+    <text x="52" y="45" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Archives, Viewers &amp; P2P</text>
+    <rect x="250" y="29" width="72" height="22" rx="11" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+    <text x="286" y="44" text-anchor="middle" fill="#BAE6FD" font-family="ui-monospace, monospace" font-size="11" font-weight="700">LAN</text>
+
+    <!-- Multi-format Archives -->
+    <rect x="14" y="72" width="320" height="114" rx="14" fill="#101624" stroke="#1E293B" stroke-width="1.2" />
+    <text x="28" y="96" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Multi-Format Archive VFS</text>
+    <text x="28" y="120" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">· Browse &amp; extract .zip, .7z, .tar, .tar.gz</text>
+    <text x="28" y="140" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">· Extract .tar.xz and .tar.bz2 directly</text>
+    <text x="28" y="162" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Apache Commons Compress + XZ · Zip-Slip safe</text>
+
+    <!-- Built-in Viewers -->
+    <rect x="14" y="198" width="320" height="126" rx="14" fill="#101624" stroke="#1E293B" stroke-width="1.2" />
+    <text x="28" y="222" fill="#5EEAD4" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Built-in Media &amp; Doc Viewers</text>
+    <text x="28" y="246" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">· Pinch-to-Zoom Image Viewer</text>
+    <text x="28" y="266" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">· Video Player &amp; Seekable Audio Player</text>
+    <text x="28" y="286" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">· Windowed O(1) Memory Text / Code Viewer</text>
+    <text x="28" y="306" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Native Android PdfRenderer PDF Viewer</text>
+
+    <!-- LocalSend v2 P2P -->
+    <rect x="14" y="336" width="320" height="134" rx="14" fill="#101624" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1.2" />
+    <text x="28" y="360" fill="#5EEAD4" font-family="system-ui, sans-serif" font-size="13" font-weight="700">LocalSend v2 (Wi-Fi P2P)</text>
+    <rect x="28" y="376" width="292" height="34" rx="9" fill="#182235" />
+    <text x="40" y="397" fill="#F1F5F9" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Encrypted LAN Discovery &amp; Transfer</text>
+    <text x="28" y="434" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">· SHA-256 TOFU fingerprint verification</text>
+    <text x="28" y="454" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Explicit user-approved peer sessions</text>
+
+    <text x="174" y="502" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="14" font-weight="700">3. Viewers, Archives &amp; LAN</text>
+    <text x="174" y="520" text-anchor="middle" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Available on Google Play · havizon.com</text>
+  </g>
+</svg>
