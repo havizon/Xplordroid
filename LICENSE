@@ -1,0 +1,61 @@
+PROPRIETARY SOFTWARE LICENSE — ALL RIGHTS RESERVED
+
+Copyright (c) 2026 HAVIZON (DEV: DK47). All Rights Reserved.
+Official Website: https://havizon.com
+
+1. Ownership and Scope
+This license governs the XploDroid software application ("Software"),
+including without limitation its compiled application packages (APK/AAB),
+native libraries, source code, build and release scripts, user interface
+designs, icons, visual assets, documentation, and cryptographic or licensing
+mechanisms owned by HAVIZON (DK47).
+
+2. All Rights Reserved
+Unless expressly authorized in writing by HAVIZON (DK47), no license or right
+of any kind is granted under copyright, patent, trademark, or trade secret
+law to:
+  (a) copy, reproduce, publish, mirror, or redistribute the Software or any
+      portion of its source code, assets, or compiled binaries;
+  (b) modify, adapt, translate, create derivative works from, rebrand, or
+      fork the Software;
+  (c) sell, resell, rent, lease, sublicense, or commercially exploit the
+      Software or any component thereof;
+  (d) reverse engineer, decompile, disassemble, extract source code or assets
+      from, or attempt to discover the underlying algorithms or internal
+      mechanisms of the Software, except strictly to the minimum extent
+      expressly permitted by non-waivable applicable law; or
+  (e) remove, obscure, alter, or bypass any copyright notice, trademark,
+      digital signature, integrity verification, or license control.
+
+3. Permitted End-User Execution of Official Releases
+Where HAVIZON officially publishes unmodified compiled release packages
+(APK/AAB) through authorized channels (such as Google Play, https://havizon.com,
+or official GitHub Releases), end users are granted a limited, non-exclusive,
+non-transferable, revocable permission to download, install, and execute
+unmodified copies of those official binaries on compatible Android devices for
+personal or authorized internal use, strictly within the authorized scope of
+distribution.
+
+4. Third-Party Open-Source Components
+Official distributions of XploDroid bundle permissive third-party open-source
+libraries (such as Apache-2.0, MIT, BSD, and Public Domain components).
+Those third-party components remain licensed exclusively under their respective
+open-source licenses. Nothing in this License limits your rights under those
+third-party licenses, nor grants any open-source rights over XploDroid itself.
+
+5. Trademarks
+"XploDroid", "HAVIZON", "DK47", and associated logos and brand identifiers are
+proprietary marks of HAVIZON. Nothing herein grants permission to use these
+names or marks for endorsement, derivative branding, or redistribution.
+
+6. Disclaimer of Warranty and Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, ACCURACY, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT
+PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL HAVIZON OR DK47 BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING DATA LOSS OR BUSINESS INTERRUPTION) ARISING IN ANY WAY OUT OF THE
+USE OF OR INABILITY TO USE THE SOFTWARE.
+
+For commercial licensing inquiries or written permissions, visit:
+https://havizon.com
